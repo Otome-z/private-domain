@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Resume"
+  short_description: "恢复之前暂停的工作，自动加载上下文并路由到正确位置。"
+  default_prompt: "Use $zch-resume to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

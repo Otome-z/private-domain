@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Test"
+  short_description: "检测项目测试基础设施，无框架时引导搭建，生成测试方案文件 TEST.md。供 exec/verify/ta..."
+  default_prompt: "Use $zch-test to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Pause"
+  short_description: "暂停工作，保存完整上下文到 .continue-here.md，支持跨 session 恢复。"
+  default_prompt: "Use $zch-pause to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

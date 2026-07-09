@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH UX"
+  short_description: "将已批准的 PRD 翻译成组件级 UX 规格。轻量级澄清 + 组件拆分 + UI 状态矩阵。"
+  default_prompt: "Use $zch-ux to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

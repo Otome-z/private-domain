@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Next"
+  short_description: "自动检测当前进度，路由到下一步。不需要参数。（ZCH Codex 工作流）"
+  default_prompt: "Use $zch-next to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

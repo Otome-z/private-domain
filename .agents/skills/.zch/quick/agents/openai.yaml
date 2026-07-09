@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Quick"
+  short_description: "小任务快速通道。跳过 PRD/UX 流程，直接 plan + exec，仍有 atomic commit。"
+  default_prompt: "Use $zch-quick to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

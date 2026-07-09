@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Backlog"
+  short_description: "想法停车场。记录、查看、提升待办想法。（ZCH Codex 工作流）"
+  default_prompt: "Use $zch-backlog to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

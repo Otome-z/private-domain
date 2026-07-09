@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Discuss"
+  short_description: "灰色地带捕捉。PRD 通过后、UX/TECH 之前，捕捉实现偏好，消除歧义。"
+  default_prompt: "Use $zch-discuss to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

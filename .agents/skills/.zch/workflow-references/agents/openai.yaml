@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Workflow References"
+  short_description: "Shared ZCH workflow templates and rules"
+  default_prompt: "Use $zch-workflow-references to inspect the shared ZCH workflow reference files."
+
+policy:
+  allow_implicit_invocation: true

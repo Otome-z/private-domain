@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Verify"
+  short_description: "验证已执行的代码是否真正达成目标。Goal-backward 检查，不信任 commit message。"
+  default_prompt: "Use $zch-verify to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

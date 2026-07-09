@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Exec"
+  short_description: "执行任务计划。按需加载 index.md，按 wave 编排，spawn subagent 执行，atom..."
+  default_prompt: "Use $zch-exec to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

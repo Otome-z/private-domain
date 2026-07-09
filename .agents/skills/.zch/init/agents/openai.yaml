@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Init"
+  short_description: "初始化项目工作流。扫描代码库，建立项目上下文，创建 STATE.md。"
+  default_prompt: "Use $zch-init to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

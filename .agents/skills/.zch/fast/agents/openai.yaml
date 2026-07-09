@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Fast"
+  short_description: "内联微任务快速执行。无 subagent、无 plan，直接在当前 context 中完成。"
+  default_prompt: "Use $zch-fast to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

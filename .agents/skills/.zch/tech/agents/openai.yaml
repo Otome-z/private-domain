@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH TECH"
+  short_description: "从已批准的 PRD 和 UX 生成技术设计文档。评分、可行性判断、架构设计。TASKS 的关键输入。"
+  default_prompt: "Use $zch-tech to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

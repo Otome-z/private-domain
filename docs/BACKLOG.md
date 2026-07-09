@@ -1,6 +1,6 @@
 # Backlog
 
-> 想法停车场。使用 `$ljz-backlog add` 添加，使用 `$ljz-backlog promote` 提升为正式需求。
+> 想法停车场。使用 `$zch-backlog add` 添加，使用 `$zch-backlog promote` 提升为正式需求。
 
 ## Ideas
 

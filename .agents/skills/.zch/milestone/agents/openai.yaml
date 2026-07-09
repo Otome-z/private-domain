@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Milestone"
+  short_description: "里程碑归档。打包已完成 feature，清理工作状态，开始新周期。"
+  default_prompt: "Use $zch-milestone to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

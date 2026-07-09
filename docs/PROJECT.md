@@ -25,7 +25,7 @@
 - **后端约束**: `api/` 用于 Elysia.js + Bun 后端 API。
 - **Web 约束**: `web/` 用于 Nuxt 4 SPA，覆盖管理后台、移动端和 H5。
 - **小程序约束**: 产品前端包含微信小程序，具体目录和框架约定待确认。
-- **工作流偏好**: LJZ 使用 `quality` 模型策略和 `milestone` Git 分支策略。
+- **工作流偏好**: ZCH 使用 `quality` 模型策略和 `milestone` Git 分支策略。
 
 ## 已有功能（从代码库推断）
 
@@ -48,8 +48,8 @@
 | 使用 Elysia.js + Bun 构建后端 API | 用户指定后端技术栈 | Accepted |
 | 使用 Nuxt 4 SPA 承载管理后台、移动端和 H5 | 用户指定 Web 端技术栈和用途 | Accepted |
 | 使用 `api/` 和 `web/` 作为目标顶层目录 | 用户指定项目结构 | Accepted |
-| LJZ 模型策略使用 `quality` | 用户选择 `A3` 中的 `A` | Accepted |
-| LJZ Git 策略使用 `milestone` | 用户选择 `A3` 中的 `3` | Accepted |
+| ZCH 模型策略使用 `quality` | 用户选择 `A3` 中的 `A` | Accepted |
+| ZCH Git 策略使用 `milestone` | 用户选择 `A3` 中的 `3` | Accepted |
 
 ---
-*Last updated: 2026-07-09 after $ljz-init*
+*Last updated: 2026-07-09 after $zch-init*

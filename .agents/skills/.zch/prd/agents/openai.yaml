@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH PRD"
+  short_description: "需求入口守门人。需求澄清、质量评分、PRD 生成。工作流唯一入口。"
+  default_prompt: "Use $zch-prd to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

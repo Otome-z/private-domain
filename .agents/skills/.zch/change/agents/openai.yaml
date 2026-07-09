@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Change"
+  short_description: "分析需求变更的影响范围，确定回滚层级，防止文档不一致。"
+  default_prompt: "Use $zch-change to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

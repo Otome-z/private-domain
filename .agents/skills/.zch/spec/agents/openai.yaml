@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Spec"
+  short_description: "中型任务单步规格。PRD + UX + TECH 三合一，一个 session 完成，直接进入 $zch-..."
+  default_prompt: "Use $zch-spec to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true

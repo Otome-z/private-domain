@@ -1,0 +1,7 @@
+interface:
+  display_name: "ZCH Tasks"
+  short_description: "从已批准的 TECH 生成精简的 XML 任务计划。每 plan 单文件，index.md 集中编排。"
+  default_prompt: "Use $zch-tasks to run this ZCH workflow step."
+
+policy:
+  allow_implicit_invocation: true
